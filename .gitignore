@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.soloflow/
+.DS_Store
+*.sqlite*
+*.db
+*.log
+.qa/
+SoloFlow-MVP.zip
